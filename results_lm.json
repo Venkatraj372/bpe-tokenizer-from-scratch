@@ -1,0 +1,212 @@
+{
+  "characters": {
+    "vocab_size": 65,
+    "params": 818048,
+    "embedding_params": 8320,
+    "train_tokens": 1003854,
+    "tokens_per_char": 1.0,
+    "context_chars": 128,
+    "steps": 3000,
+    "val_loss_per_token": 1.7234,
+    "val_bits_per_char": 2.4864,
+    "train_time_s": 269.1,
+    "history": [
+      {
+        "step": 0,
+        "val_loss_per_token": 4.184860396385193,
+        "val_bits_per_char": 6.0374773406775395
+      },
+      {
+        "step": 300,
+        "val_loss_per_token": 2.426690948009491,
+        "val_bits_per_char": 3.5009749964634302
+      },
+      {
+        "step": 600,
+        "val_loss_per_token": 2.1894865334033966,
+        "val_bits_per_char": 3.158761363834248
+      },
+      {
+        "step": 900,
+        "val_loss_per_token": 2.0669968247413637,
+        "val_bits_per_char": 2.982046068587599
+      },
+      {
+        "step": 1200,
+        "val_loss_per_token": 1.9814864605665208,
+        "val_bits_per_char": 2.8586806902479442
+      },
+      {
+        "step": 1500,
+        "val_loss_per_token": 1.9041417330503463,
+        "val_bits_per_char": 2.747095835421451
+      },
+      {
+        "step": 1800,
+        "val_loss_per_token": 1.8370068669319153,
+        "val_bits_per_char": 2.6502406970016463
+      },
+      {
+        "step": 2100,
+        "val_loss_per_token": 1.8041317731142044,
+        "val_bits_per_char": 2.6028119621820753
+      },
+      {
+        "step": 2400,
+        "val_loss_per_token": 1.7692454904317856,
+        "val_bits_per_char": 2.552481695161099
+      },
+      {
+        "step": 2700,
+        "val_loss_per_token": 1.7386611640453338,
+        "val_bits_per_char": 2.5083578391544354
+      },
+      {
+        "step": 3000,
+        "val_loss_per_token": 1.7234457343816758,
+        "val_bits_per_char": 2.4864066142336814
+      }
+    ],
+    "sample": "ROMEO:\nNet last they eyes the depter the neem shall at\nThem distangents make to hearth his tribht conful hand:\nI would thou discons what take proudlents of t"
+  },
+  "bpe_512": {
+    "vocab_size": 512,
+    "params": 875264,
+    "embedding_params": 65536,
+    "train_tokens": 516405,
+    "tokens_per_char": 0.5326,
+    "context_chars": 240,
+    "steps": 3000,
+    "val_loss_per_token": 2.9718,
+    "val_bits_per_char": 2.2833,
+    "train_time_s": 256.0,
+    "history": [
+      {
+        "step": 0,
+        "val_loss_per_token": 6.234894645214081,
+        "val_bits_per_char": 4.790344801931561
+      },
+      {
+        "step": 300,
+        "val_loss_per_token": 3.720666927099228,
+        "val_bits_per_char": 2.858633303071071
+      },
+      {
+        "step": 600,
+        "val_loss_per_token": 3.545387440919876,
+        "val_bits_per_char": 2.723963958473723
+      },
+      {
+        "step": 900,
+        "val_loss_per_token": 3.3790788531303404,
+        "val_bits_per_char": 2.596187063374828
+      },
+      {
+        "step": 1200,
+        "val_loss_per_token": 3.2811756134033203,
+        "val_bits_per_char": 2.520966822744365
+      },
+      {
+        "step": 1500,
+        "val_loss_per_token": 3.177945750951767,
+        "val_bits_per_char": 2.441654073590136
+      },
+      {
+        "step": 1800,
+        "val_loss_per_token": 3.1103281736373902,
+        "val_bits_per_char": 2.3897026728947344
+      },
+      {
+        "step": 2100,
+        "val_loss_per_token": 3.0485028088092805,
+        "val_bits_per_char": 2.3422014989560225
+      },
+      {
+        "step": 2400,
+        "val_loss_per_token": 3.0168605625629423,
+        "val_bits_per_char": 2.3178903792895604
+      },
+      {
+        "step": 2700,
+        "val_loss_per_token": 2.9810899913311006,
+        "val_bits_per_char": 2.2904074177139213
+      },
+      {
+        "step": 3000,
+        "val_loss_per_token": 2.971803730726242,
+        "val_bits_per_char": 2.2832726716196934
+      }
+    ],
+    "sample": "ROMEO:\nGo:\nGood mine hither, make be here I am age.\n\nGREUCESTER:\nWhy, softtweet boldly make away strong: you\nThat is, too softrire royal.\n\nHASTINGS:\nHath, sir, that the dangeter,\nWe'll be it with an other voiant sweet feast of thy\nStill tongue slain; whoman, as means, love of it\nSo"
+  },
+  "bpe_2048": {
+    "vocab_size": 2048,
+    "params": 1071872,
+    "embedding_params": 262144,
+    "train_tokens": 346827,
+    "tokens_per_char": 0.3905,
+    "context_chars": 328,
+    "steps": 3000,
+    "val_loss_per_token": 3.9007,
+    "val_bits_per_char": 2.1977,
+    "train_time_s": 262.0,
+    "history": [
+      {
+        "step": 0,
+        "val_loss_per_token": 7.641766512393952,
+        "val_bits_per_char": 4.305420395388329
+      },
+      {
+        "step": 300,
+        "val_loss_per_token": 4.670475494861603,
+        "val_bits_per_char": 2.631375928474836
+      },
+      {
+        "step": 600,
+        "val_loss_per_token": 4.417925405502319,
+        "val_bits_per_char": 2.4890875840428133
+      },
+      {
+        "step": 900,
+        "val_loss_per_token": 4.257347524166107,
+        "val_bits_per_char": 2.398616973061454
+      },
+      {
+        "step": 1200,
+        "val_loss_per_token": 4.124141484498978,
+        "val_bits_per_char": 2.3235678336979824
+      },
+      {
+        "step": 1500,
+        "val_loss_per_token": 4.080422025918961,
+        "val_bits_per_char": 2.2989360095850033
+      },
+      {
+        "step": 1800,
+        "val_loss_per_token": 4.021654999256134,
+        "val_bits_per_char": 2.26582628884699
+      },
+      {
+        "step": 2100,
+        "val_loss_per_token": 3.9674506425857543,
+        "val_bits_per_char": 2.235287205724121
+      },
+      {
+        "step": 2400,
+        "val_loss_per_token": 3.934170204401016,
+        "val_bits_per_char": 2.216536792832594
+      },
+      {
+        "step": 2700,
+        "val_loss_per_token": 3.917615020275116,
+        "val_bits_per_char": 2.2072094956337778
+      },
+      {
+        "step": 3000,
+        "val_loss_per_token": 3.900736951828003,
+        "val_bits_per_char": 2.197700283332001
+      }
+    ],
+    "sample": "ROMEO:\nI'll discont to be thy droad from thee,\nWhich he shall appear her thy grave\nAnd dart no more amended with her fortune's grave,\nWhom than by the reverendred of words,\nIt is not in the patrious cried,\nAnd giver aright with false o'er I send.\n\nJULIET:\nO, good time, hear me speak no more,\nA happy head, and thy brother's friend, proclaim\nWhich youed, as I to the watch be found of thy looks.\n\nJULIET:\nAnother'd men, and, mother, though me have been,\nWhen he was a tak"
+  }
+}

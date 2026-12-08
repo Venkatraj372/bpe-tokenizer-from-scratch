@@ -1,0 +1,250 @@
+{
+  "granularity": {
+    "characters": {
+      "vocab_size": 65,
+      "chars_per_token": 1.0,
+      "unknown_rate": 0.0
+    },
+    "words": {
+      "vocab_size": 12569,
+      "chars_per_token": 4.16,
+      "unknown_rate": 0.0459,
+      "unknown_examples": [
+        "ADRIAN",
+        "AEacides",
+        "AEneas",
+        "ALONSO",
+        "ANTONIO",
+        "ARIEL",
+        "Abhorred",
+        "Absolute",
+        "According",
+        "African",
+        "Ajax",
+        "Allaying"
+      ]
+    },
+    "bpe_2048": {
+      "vocab_size": 2048,
+      "chars_per_token": 2.56,
+      "unknown_rate": 0.0
+    }
+  },
+  "vocab_sweep": [
+    {
+      "vocab_size": 256,
+      "val_tokens": 111540,
+      "chars_per_token": 1.0,
+      "train_time_s": 0.55
+    },
+    {
+      "vocab_size": 512,
+      "val_tokens": 59401,
+      "chars_per_token": 1.878,
+      "train_time_s": 2.12
+    },
+    {
+      "vocab_size": 1024,
+      "val_tokens": 49420,
+      "chars_per_token": 2.257,
+      "train_time_s": 4.68
+    },
+    {
+      "vocab_size": 2048,
+      "val_tokens": 43559,
+      "chars_per_token": 2.561,
+      "train_time_s": 11.23
+    },
+    {
+      "vocab_size": 4096,
+      "val_tokens": 38425,
+      "chars_per_token": 2.903,
+      "train_time_s": 25.38
+    },
+    {
+      "vocab_size": 8192,
+      "val_tokens": 35005,
+      "chars_per_token": 3.186,
+      "train_time_s": 55.66
+    }
+  ],
+  "learned_tokens": {
+    "first_20_merges": [
+      " t",
+      "he",
+      " a",
+      "ou",
+      " s",
+      " m",
+      "in",
+      " w",
+      "re",
+      "ha",
+      " the",
+      "nd",
+      " b",
+      "is",
+      "or",
+      " f",
+      "er",
+      "ll",
+      "it",
+      "on"
+    ],
+    "longest_tokens": [
+      " Northumberland",
+      "NORTHUMBERLAND",
+      " entertainment",
+      "Northumberland",
+      " understanding",
+      " imprisonment",
+      " satisfaction",
+      " discontented",
+      " intelligence",
+      " proclamation",
+      " circumstance",
+      " commonwealth",
+      " chastisement",
+      " apprehension",
+      " BOLINGBROKE"
+    ],
+    "example": [
+      "ROMEO",
+      ":",
+      " What",
+      " light",
+      " through",
+      " yonder",
+      " wind",
+      "ow",
+      " breaks",
+      "?"
+    ]
+  },
+  "tamil_vs_english": {
+    "tokenizers": {
+      "UTF-8 bytes (no merges)": {
+        "tamil_tokens": 105347,
+        "english_tokens": 34567,
+        "ratio": 3.05,
+        "tamil_chars_per_token": 0.37,
+        "english_chars_per_token": 1.0
+      },
+      "My BPE 4k, trained on English": {
+        "tamil_tokens": 105347,
+        "english_tokens": 10159,
+        "ratio": 10.37,
+        "tamil_chars_per_token": 0.37,
+        "english_chars_per_token": 3.4
+      },
+      "My BPE 4k, trained on Tamil + English": {
+        "tamil_tokens": 11323,
+        "english_tokens": 10848,
+        "ratio": 1.04,
+        "tamil_chars_per_token": 3.42,
+        "english_chars_per_token": 3.19
+      },
+      "GPT-2 (50k)": {
+        "tamil_tokens": 105267,
+        "english_tokens": 8165,
+        "ratio": 12.89,
+        "tamil_chars_per_token": 0.37,
+        "english_chars_per_token": 4.23
+      },
+      "GPT-4 (100k)": {
+        "tamil_tokens": 52560,
+        "english_tokens": 8105,
+        "ratio": 6.48,
+        "tamil_chars_per_token": 0.74,
+        "english_chars_per_token": 4.26
+      },
+      "GPT-4o (200k)": {
+        "tamil_tokens": 14015,
+        "english_tokens": 8059,
+        "ratio": 1.74,
+        "tamil_chars_per_token": 2.76,
+        "english_chars_per_token": 4.29
+      }
+    },
+    "data": {
+      "test_kurals": 330,
+      "tamil_chars": 38671,
+      "english_chars": 34567,
+      "tamil_words": 4581,
+      "english_words": 6544,
+      "tamil_utf8_bytes_per_char": 2.72,
+      "english_utf8_bytes_per_char": 1.0
+    },
+    "example": {
+      "kural_number": 1001,
+      "couplet": "வைத்தான்வாய் சான்ற பெரும்பொருள் அஃதுண்ணான்\nசெத்தான் செயக்கிடந்தது இல்.",
+      "tamil": "ஒருவன் இடமெல்லாம் நிறைந்த பெரும் பொருளைச் சேர்த்து வைத்து அதை உண்டு நூகராமல் இறந்து போனால் அவன் அந்த பொருளால் செய்ய முடிந்தது ஒன்றுமில்லை.",
+      "english": "He who does not enjoy the immense riches he has heaped up in his house, is (to be reckoned as) dead, (for) there is nothing achieved (by him)",
+      "tokens": {
+        "My BPE 4k, trained on Tamil + English": {
+          "tamil": 33,
+          "english": 45
+        },
+        "GPT-2 (50k)": {
+          "tamil": 378,
+          "english": 37
+        },
+        "GPT-4 (100k)": {
+          "tamil": 192,
+          "english": 38
+        },
+        "GPT-4o (200k)": {
+          "tamil": 42,
+          "english": 38
+        }
+      }
+    }
+  },
+  "regex_and_tamil": {
+    "word": "எழுத்தெல்லாம்",
+    "gpt2_regex_pieces": [
+      "எழ",
+      "ு",
+      "த",
+      "்",
+      "த",
+      "ெ",
+      "ல",
+      "்",
+      "ல",
+      "ா",
+      "ம",
+      "்"
+    ],
+    "with_marks_pieces": [
+      "எழுத்தெல்லாம்"
+    ],
+    "gpt2": {
+      "tamil_test_tokens": 29063,
+      "chars_per_token": 1.33,
+      "example_tokens": [
+        "எழ",
+        "ு",
+        "த",
+        "்",
+        "த",
+        "ெ",
+        "ல",
+        "்",
+        "ல",
+        "ா",
+        "ம",
+        "்"
+      ]
+    },
+    "gpt2+marks": {
+      "tamil_test_tokens": 10287,
+      "chars_per_token": 3.76,
+      "example_tokens": [
+        "எழ",
+        "ுத்த",
+        "ெல்லாம்"
+      ]
+    }
+  }
+}
